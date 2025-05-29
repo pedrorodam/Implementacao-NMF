@@ -1,0 +1,1 @@
+Execução 3, Recall@5: 0.0917
